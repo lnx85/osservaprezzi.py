@@ -25,8 +25,7 @@ jobs:
           cache-dependency-path: "requirements*"
       - name: Install dependencies
         run: |
-          pip install -r requirements.txt
-          pip install -r requirements_test.txt
+          pip install --only-binary :all: --require-hashes -r requirements_ci.txt
       # Following steps cannot run by pre-commit.ci as repo = local
       - name: Run mypy
         run: mypy osservaprezzi/
@@ -50,12 +49,12 @@ jobs:
           cache-dependency-path: "requirements*"
       - name: Install dependencies
         run: |
-          pip install -r requirements.txt
-          pip install -r requirements_test.txt
+          pip install --only-binary :all: --require-hashes -r requirements_ci.txt
       - name: Run pytest
         run: pytest --cov=. --cov-config=.coveragerc --cov-report xml:coverage.xml
       - name: SonarCloud scan
-        uses: sonarsource/sonarcloud-github-action@master
+        # v8.5.1
+        uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16
         if: (github.event.sender.login == github.event.repository.owner.login) && (github.repository == 'lnx85/osservaprezzi.py')
         env:
           GITHUB_TOKEN: ${{ secrets.GIT_TOKEN }}

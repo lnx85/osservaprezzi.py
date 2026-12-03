@@ -1,11 +1,144 @@
 # serializer version: 1
 # name: test_single_station[1-response0][station_1]
-  Station(id=1, name='Octan Service Area', description='Octan Service Area', fuels=[Fuel(id=20001, price=1.839, name='Benzina', fuel_id=1, is_self=True, insert_date=datetime.datetime(2024, 7, 2, 12, 0, 38, tzinfo=datetime.timezone.utc), validity_date=datetime.datetime(2024, 7, 2, 11, 59, tzinfo=datetime.timezone.utc)), Fuel(id=20002, price=1.709, name='Gasolio', fuel_id=2, is_self=True, insert_date=datetime.datetime(2024, 7, 2, 12, 0, 38, tzinfo=datetime.timezone.utc), validity_date=datetime.datetime(2024, 7, 2, 11, 59, tzinfo=datetime.timezone.utc))], location=GPSCoordinates(latitude=0, longitude=0), insert_date=None, address='Service Area Address', brand='Octan', email='', website='', phone='', company='Ugo Legozzi', services=[Service(id=6, description='Bancomat')])
+  Station(
+    address='Service Area Address',
+    brand='Octan',
+    company='Ugo Legozzi',
+    description='Octan Service Area',
+    email='',
+    fuels=list([
+      Fuel(
+        fuel_id=1,
+        id=20001,
+        insert_date=datetime.datetime(2024, 7, 2, 12, 0, 38, tzinfo=datetime.timezone.utc),
+        is_self=True,
+        name='Benzina',
+        price=1.839,
+        validity_date=datetime.datetime(2024, 7, 2, 11, 59, tzinfo=datetime.timezone.utc),
+      ),
+      Fuel(
+        fuel_id=2,
+        id=20002,
+        insert_date=datetime.datetime(2024, 7, 2, 12, 0, 38, tzinfo=datetime.timezone.utc),
+        is_self=True,
+        name='Gasolio',
+        price=1.709,
+        validity_date=datetime.datetime(2024, 7, 2, 11, 59, tzinfo=datetime.timezone.utc),
+      ),
+    ]),
+    id=1,
+    insert_date=None,
+    location=GPSCoordinates(
+      latitude=0,
+      longitude=0,
+    ),
+    name='Octan Service Area',
+    phone='',
+    services=list([
+      Service(
+        description='Bancomat',
+        id=6,
+      ),
+    ]),
+    website='',
+  )
 # ---
 # name: test_stations[test0-response0][stations]
   list([
-    Station(id=1, name='Service Area 1', description='', fuels=[Fuel(id=10001, price=2.079, name='Benzina', fuel_id=1, is_self=False, insert_date=None, validity_date=None), Fuel(id=10002, price=1.869, name='Benzina', fuel_id=1, is_self=True, insert_date=None, validity_date=None), Fuel(id=10003, price=1.989, name='Gasolio', fuel_id=2, is_self=False, insert_date=None, validity_date=None), Fuel(id=10004, price=1.779, name='Gasolio', fuel_id=2, is_self=True, insert_date=None, validity_date=None)], location=GPSCoordinates(latitude=1.5, longitude=5.9), insert_date=datetime.datetime(1985, 5, 1, 18, 20, tzinfo=datetime.timezone(datetime.timedelta(seconds=3600))), address='This is the service area address', brand='Octan', email=None, website=None, phone=None, company=None, services=[]),
-    Station(id=2, name='Service Area 2', description='', fuels=[Fuel(id=20001, price=1.839, name='Benzina', fuel_id=1, is_self=True, insert_date=None, validity_date=None), Fuel(id=20002, price=1.709, name='Gasolio', fuel_id=2, is_self=True, insert_date=None, validity_date=None)], location=GPSCoordinates(latitude=1.6, longitude=4.7), insert_date=datetime.datetime(1985, 9, 5, 11, 56, 40, tzinfo=datetime.timezone(datetime.timedelta(seconds=3600))), address=None, brand='Octan', email=None, website=None, phone=None, company=None, services=[]),
+    Station(
+      address='This is the service area address',
+      brand='Octan',
+      company=None,
+      description='',
+      email=None,
+      fuels=list([
+        Fuel(
+          fuel_id=1,
+          id=10001,
+          insert_date=None,
+          is_self=False,
+          name='Benzina',
+          price=2.079,
+          validity_date=None,
+        ),
+        Fuel(
+          fuel_id=1,
+          id=10002,
+          insert_date=None,
+          is_self=True,
+          name='Benzina',
+          price=1.869,
+          validity_date=None,
+        ),
+        Fuel(
+          fuel_id=2,
+          id=10003,
+          insert_date=None,
+          is_self=False,
+          name='Gasolio',
+          price=1.989,
+          validity_date=None,
+        ),
+        Fuel(
+          fuel_id=2,
+          id=10004,
+          insert_date=None,
+          is_self=True,
+          name='Gasolio',
+          price=1.779,
+          validity_date=None,
+        ),
+      ]),
+      id=1,
+      insert_date=datetime.datetime(1985, 5, 1, 18, 20, tzinfo=datetime.timezone(datetime.timedelta(seconds=3600))),
+      location=GPSCoordinates(
+        latitude=1.5,
+        longitude=5.9,
+      ),
+      name='Service Area 1',
+      phone=None,
+      services=list([
+      ]),
+      website=None,
+    ),
+    Station(
+      address=None,
+      brand='Octan',
+      company=None,
+      description='',
+      email=None,
+      fuels=list([
+        Fuel(
+          fuel_id=1,
+          id=20001,
+          insert_date=None,
+          is_self=True,
+          name='Benzina',
+          price=1.839,
+          validity_date=None,
+        ),
+        Fuel(
+          fuel_id=2,
+          id=20002,
+          insert_date=None,
+          is_self=True,
+          name='Gasolio',
+          price=1.709,
+          validity_date=None,
+        ),
+      ]),
+      id=2,
+      insert_date=datetime.datetime(1985, 9, 5, 11, 56, 40, tzinfo=datetime.timezone(datetime.timedelta(seconds=3600))),
+      location=GPSCoordinates(
+        latitude=1.6,
+        longitude=4.7,
+      ),
+      name='Service Area 2',
+      phone=None,
+      services=list([
+      ]),
+      website=None,
+    ),
   ])
 # ---
 # name: test_stations[test1-response1][stations]
