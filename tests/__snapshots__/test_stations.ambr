@@ -5,6 +5,7 @@
     brand='Octan',
     company='Ugo Legozzi',
     description='Octan Service Area',
+    distance=None,
     email='',
     fuels=list([
       Fuel(
@@ -28,11 +29,26 @@
     ]),
     id=1,
     insert_date=None,
-    location=GPSCoordinates(
-      latitude=0,
-      longitude=0,
-    ),
+    location=None,
     name='Octan Service Area',
+    opening_hours=list([
+      OpeningHours(
+        afternoon_close='19:00',
+        afternoon_open='14:00',
+        continuous_close=None,
+        continuous_open=None,
+        day=1,
+        id=27708,
+        is_24h=False,
+        is_closed=False,
+        is_continuous=False,
+        is_self=True,
+        is_served=False,
+        is_unknown=False,
+        morning_close='12:30',
+        morning_open='06:45',
+      ),
+    ]),
     phone='',
     services=list([
       Service(
@@ -50,6 +66,7 @@
       brand='Octan',
       company=None,
       description='',
+      distance=1.2397111755203019,
       email=None,
       fuels=list([
         Fuel(
@@ -96,6 +113,8 @@
         longitude=5.9,
       ),
       name='Service Area 1',
+      opening_hours=list([
+      ]),
       phone=None,
       services=list([
       ]),
@@ -106,6 +125,7 @@
       brand='Octan',
       company=None,
       description='',
+      distance=None,
       email=None,
       fuels=list([
         Fuel(
@@ -134,6 +154,8 @@
         longitude=4.7,
       ),
       name='Service Area 2',
+      opening_hours=list([
+      ]),
       phone=None,
       services=list([
       ]),

@@ -64,7 +64,7 @@ class Osservaprezzi:
     async def get_station(self, station_id: int) -> Station | None:
         """Get station."""
         json = await self._get(PATH_API_SERVICE_AREA % station_id)
-        return station_from_json(json) if "id" in json else None
+        return station_from_json(json) if json.get("id") is not None else None
 
     async def _get(self, path: str) -> dict[str, Any]:
         """Perform a GET request."""

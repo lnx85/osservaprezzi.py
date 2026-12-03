@@ -116,3 +116,12 @@ async def test_post_response_unexpected_status(client: Osservaprezzi) -> None:
 async def test_get_station_not_found(client: Osservaprezzi) -> None:
     with patch("aiohttp.ClientSession.get", mock_response(HTTPStatus.OK, {})):
         assert await client.get_station(1) is None
+
+
+async def test_get_station_null_fields(client: Osservaprezzi) -> None:
+    response = mock_response(
+        HTTPStatus.OK,
+        {"id": None, "name": None, "fuels": None, "services": None},
+    )
+    with patch("aiohttp.ClientSession.get", response):
+        assert await client.get_station(1) is None

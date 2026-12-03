@@ -43,6 +43,7 @@ STATIONS: list[dict[str, Any]] = [
         "insertDate": "1985-05-01T18:20:00+01:00",
         "address": "This is the service area address",
         "brand": "Octan",
+        "distance": "1.2397111755203019",
     },
     {
         "id": 2,
@@ -102,4 +103,22 @@ STATION_DETAILS: dict[str, Any] = {
     "website": "",
     "company": "Ugo Legozzi",
     "services": [{"id": 6, "description": "Bancomat"}],
+    "orariapertura": [
+        {
+            "orariAperturaId": 27708,
+            "giornoSettimanaId": 1,
+            "oraAperturaMattina": "06:45",
+            "oraChiusuraMattina": "12:30",
+            "oraAperturaPomeriggio": "14:00",
+            "oraChiusuraPomeriggio": "19:00",
+            "flagOrarioContinuato": False,
+            "oraAperturaOrarioContinuato": None,
+            "oraChiusuraOrarioContinuato": None,
+            "flagH24": False,
+            "flagChiusura": False,
+            "flagNonComunicato": False,
+            "flagServito": False,
+            "flagSelf": True,
+        },
+    ],
 }
