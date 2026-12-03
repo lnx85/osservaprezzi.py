@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
@@ -46,7 +46,7 @@ class Station:
     name: str
     description: str
     fuels: list[Fuel]
-    location: GPSCoordinates
+    location: GPSCoordinates | None
     insert_date: datetime | None
     address: str | None
     brand: str | None
@@ -55,6 +55,8 @@ class Station:
     phone: str | None
     company: str | None
     services: list[Service] | None
+    distance: float | None = None
+    opening_hours: list[OpeningHours] = field(default_factory=list)
 
 
 @dataclass(frozen=True)
@@ -81,3 +83,24 @@ class Service:
 
     id: str | int
     description: str
+
+
+@dataclass(frozen=True)
+# pylint: disable-next=too-many-instance-attributes
+class OpeningHours:
+    """Opening hours definition."""
+
+    id: int
+    day: int
+    morning_open: str | None
+    morning_close: str | None
+    afternoon_open: str | None
+    afternoon_close: str | None
+    is_continuous: bool
+    continuous_open: str | None
+    continuous_close: str | None
+    is_24h: bool
+    is_closed: bool
+    is_unknown: bool
+    is_served: bool
+    is_self: bool
