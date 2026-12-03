@@ -28,7 +28,7 @@ repos:
     hooks:
       - id: codespell
         args:
-          - --ignore-words-list=osservaprezzi
+          - --ignore-words-list=osservaprezzi,astroid
           - --skip="./.*,*.csv,*.json"
           - --quiet-level=2
         exclude_types:
