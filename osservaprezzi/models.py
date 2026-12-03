@@ -6,7 +6,7 @@ from dataclasses import dataclass, field
 from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
-    from datetime import datetime
+    from datetime import date, datetime
 
 
 @dataclass(frozen=True)
@@ -104,3 +104,29 @@ class OpeningHours:
     is_unknown: bool
     is_served: bool
     is_self: bool
+
+
+@dataclass(frozen=True)
+# pylint: disable-next=too-many-instance-attributes
+class RegistryStation:
+    """Registry station definition."""
+
+    id: int
+    operator: str
+    brand: str
+    type: str
+    name: str
+    address: str
+    municipality: str
+    province: str
+    location: GPSCoordinates | None
+
+
+@dataclass(frozen=True)
+class Registry:
+    """Stations registry definition."""
+
+    stations: list[RegistryStation]
+    extraction_date: date | None
+    etag: str | None = None
+    last_modified: str | None = None
