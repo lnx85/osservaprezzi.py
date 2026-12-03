@@ -51,6 +51,17 @@ async def main():
     station = await client.get_station(47997)
     print(station.name)
 
+    # official registry of all stations (about 24,000)
+    registry = await client.get_registry()
+    print(registry.extraction_date, len(registry.stations))
+
+    # download it again only if it has changed, otherwise None
+    updated = await client.get_registry(
+        etag=registry.etag, last_modified=registry.last_modified
+    )
+    if updated is None:
+        print("Registry not modified")
+
 
 if __name__ == '__main__':
     asyncio.run(main())
