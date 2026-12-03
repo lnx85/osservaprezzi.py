@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
-DEFAULT_TIMEOUT = 10
+from aiohttp import ClientTimeout
+
+DEFAULT_TIMEOUT = ClientTimeout(total=10)
 URL_API_ENDPOINT = "https://carburanti.mise.gov.it/ospzApi"
 PATH_API_BRANDS = "registry/alllogos"
 PATH_API_FUELS = "registry/fuels"

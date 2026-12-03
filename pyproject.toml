@@ -54,6 +54,7 @@ ignore = [
     "ANN401", # Opinioated warning on disallowing dynamically typed expressions
     "D203", # Conflicts with other rules
     "D213", # Conflicts with other rules
+    "CPY001", # Missing copyright notice
     "EM101", # raw-string-in-exception
 
     "D105",  # Missing docstring in magic method

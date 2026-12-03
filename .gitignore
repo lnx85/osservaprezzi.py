@@ -24,3 +24,6 @@ nosetests.xml
 .*_cache
 
 test.py
+
+# Claude Code
+.claude/
